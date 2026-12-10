@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: molpipeline
-  version: "0.13.1"
+  version: "0.14.0"
   python_min: "3.11"
 
 package:
@@ -11,10 +11,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/molpipeline-${{ version }}.tar.gz
-  sha256: b5579c30761b6ca5899f69f904ff83f9ca117c1035cbb99709f4c8e4278d3da7
+  sha256: 41e9668c7301ebe54ec0fb6c411fcfe0ad37b58f474e8e5d95824a7c2e6dbb79
 
 build:
-  number: 1
+  number: 0
   noarch: python
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
